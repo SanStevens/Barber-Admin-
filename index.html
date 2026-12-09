@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#12100c" />
+<meta name="description" content="Barber Admin — gestão de barbearia em poucos toques: agenda, caixa, financeiro, provador de estilos e mídia social." />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+<meta name="referrer" content="no-referrer" />
+<title>Barber Admin — Gestão de Barbearia</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand">
+      <img id="brandLogo" src="assets/logo.svg" alt="Logo da barbearia" />
+      <div>
+        <strong id="brandName">Barber Admin</strong>
+        <small id="brandTagline">Gestão em poucos toques</small>
+      </div>
+    </div>
+    <nav id="mainNav" aria-label="Navegação principal"></nav>
+    <div class="side-foot">
+      <button class="btn ghost small" data-action="open-lgpd">Privacidade · LGPD</button>
+      <small>Dados salvos neste aparelho</small>
+    </div>
+  </aside>
+
+  <main id="main">
+    <header id="topbar">
+      <div>
+        <h1 id="pageTitle">Painel</h1>
+        <p id="pageSubtitle"></p>
+      </div>
+      <div class="top-actions">
+        <span id="clock" class="clock" aria-label="Hora atual"></span>
+        <button class="btn primary" data-action="quick-sale">⚡ Atendimento rápido</button>
+      </div>
+    </header>
+    <section id="view" tabindex="-1"></section>
+    <footer class="app-foot">
+      <span id="footShop">Barber Admin</span> · Feito para a correria da barbearia: menos digitação, mais corte.
+    </footer>
+  </main>
+</div>
+
+<div id="modalRoot"></div>
+<div id="toastRoot" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

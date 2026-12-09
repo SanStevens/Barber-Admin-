@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Barber Admin">
+  <rect width="128" height="128" rx="28" fill="#171410"/>
+  <rect x="50" y="14" width="28" height="100" rx="14" fill="#f5efe4"/>
+  <path d="M50 34 78 50v14L50 48Z" fill="#c0392b"/>
+  <path d="M50 62 78 78v14L50 76Z" fill="#2456a6"/>
+  <path d="M50 90l28 16v8H50Z" fill="#c0392b"/>
+  <rect x="44" y="8" width="40" height="12" rx="6" fill="#d4a017"/>
+  <rect x="44" y="108" width="40" height="12" rx="6" fill="#d4a017"/>
+</svg>
