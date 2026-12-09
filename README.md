@@ -4,12 +4,17 @@
 
 # Barber Admin
 
+### ✍️ Criado por **Marcos Gabriel** ([@SanStevens](https://github.com/SanStevens))
+
 **O sistema de gestão feito para a correria da barbearia: menos digitação, mais corte.**
 
-Agenda, atendimento rápido em poucos toques, financeiro, provador de estilos
-com foto do cliente, imagens diárias prontas para o Instagram e lembretes de
-WhatsApp — tudo personalizado com a logo e a identidade visual da sua
-barbearia, com servidor seguro, LGPD e aviso sonoro do próximo cliente.
+Agenda, atendimento rápido em poucos toques, financeiro, **provador de
+estilos pelo Instagram** — digite o @ do cliente, o sistema procura uma selfie
+com o rosto bem visível e, em poucos segundos, ele testa os modelos de corte
+mais pedidos, com refazer, testar novo e excluir em poucos toques —, imagens
+diárias prontas para o Instagram e lembretes de WhatsApp. Tudo personalizado
+com a logo e a identidade visual da sua barbearia, com servidor seguro, LGPD,
+backup com restauração e aviso sonoro do próximo cliente.
 
 <br />
 
@@ -90,7 +95,7 @@ para usar como aplicativo (PWA).
 | 👥 **Clientes** | Última visita, dias sem cortar, botão de retorno no WhatsApp, imagem de lembrete |
 | 💬 **WhatsApp** | Mensagens prontas de no máximo **2 linhas**, com redirecionamento `wa.me` já preenchido |
 | 💰 **Financeiro** | Entradas/saídas, saldo do mês, ticket médio, gráfico dos últimos 7 dias |
-| 📸 **Provador de estilos** | Foto na hora (câmera ou envio) + estilos mais pedidos sobre o cabelo, **sem alterar o rosto**, com ajuste de tamanho/posição/cor e download do resultado |
+| 📸 **Provador de estilos pelo Instagram** | Digite o @ do cliente → tela de carregamento procurando selfie com o rosto bem visível → modelos de corte em poucos segundos, **sem alterar o rosto**, com **refazer, testar novo e excluir** em poucos toques (câmera/envio de foto também disponíveis) |
 | 🎨 **Mídia Social** | Imagens diárias prontas — *estamos abertos*, *fechado hoje*, *agenda aberta*, *promoção*, *lembrete*, *obrigado* — com nome, cor e logo da barbearia, legenda pronta e compartilhamento |
 | 💈 **Identidade visual** | Nome, slogan, logo, cor principal e @ do Instagram aplicados em todo o sistema e nas artes |
 | 🔐 **LGPD** | Consentimento para foto e mensagens, política de privacidade, exportar/apagar dados, dados do controlador |
@@ -110,7 +115,14 @@ a tela já está pronta para receber essa integração.
 
 ## 📸 Sobre o Instagram
 
-O sistema gera a arte e a legenda prontas, baixa/compartilha a imagem e abre
+No **provador pelo Instagram**, você digita o @ do cliente e o fluxo de busca
+de selfie é iniciado na hora. Como o Instagram não libera a busca automática de
+fotos de outras contas para aplicativos, o sistema abre o perfil para escolher
+a selfie (ou recebe o envio/câmera) e já cai nos modelos de corte — a versão
+totalmente automática depende de o cliente autorizar/enviar a selfie, por
+exemplo via QR Code ou link no WhatsApp.
+
+O sistema também gera a arte e a legenda prontas, baixa/compartilha a imagem e abre
 o perfil da barbearia. A **publicação direta** pelo sistema exige um app
 aprovado na Meta (Instagram Graph API) com conta comercial — etapa de
 integração futura, que depende de aprovação da Meta.
@@ -172,6 +184,10 @@ barber-admin/
 ---
 
 **Barber Admin** · Feito para a correria da barbearia. 💈
+
+## ✍️ Autor
+
+**Marcos Gabriel** ([@SanStevens](https://github.com/SanStevens)) — criador do Barber Admin.
 
 ## 📄 Licença
 
