@@ -4,7 +4,7 @@
 
 # Barber Admin
 
-### ✍️ Criado por **Marcos Gabriel** ([@SanStevens](https://github.com/SanStevens))
+### ✍️ Criado por **Marcos Gabriel** · Instagram [@gabrielstevens_](https://www.instagram.com/gabrielstevens_/)
 
 **O sistema de gestão feito para a correria da barbearia: menos digitação, mais corte.**
 
@@ -51,6 +51,10 @@ backup com restauração e aviso sonoro do próximo cliente.
 ### 🎨 3. Mídia social, WhatsApp e financeiro
 
 <img src="docs/assets/demo-midia.gif" alt="Vídeo demonstrativo: mídia social, WhatsApp e financeiro" width="100%" />
+
+### 📷 4. Provador pelo Instagram — digite o @ e teste o corte
+
+<img src="docs/assets/demo-instagram.gif" alt="Vídeo demonstrativo: provador pelo Instagram" width="100%" />
 
 ## 🖼️ O painel
 
@@ -187,7 +191,7 @@ barber-admin/
 
 ## ✍️ Autor
 
-**Marcos Gabriel** ([@SanStevens](https://github.com/SanStevens)) — criador do Barber Admin.
+**Marcos Gabriel** · Instagram [@gabrielstevens_](https://www.instagram.com/gabrielstevens_/) — criador do Barber Admin.
 
 ## 📄 Licença
 
