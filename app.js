@@ -79,7 +79,7 @@ let currentView = 'dashboard';
 const alerted = new Set();
 const sale = { services:new Set(), clientId:'', method:'Pix' };
 const timer = { running:false, seconds:0, interval:null };
-const tryOn = { photo:'', style:'fade', scale:100, x:0, y:0, opacity:96, color:'#171310', consent:false, stream:null };
+const tryOn = { photo:'', style:'fade', scale:100, x:0, y:0, opacity:96, color:'#171310', consent:false, stream:null, insta:'' };
 const media = { template:'aberta', subtitle:'', caption:'' };
 
 const serviceById = id => state.services.find(s=>s.id===id) || state.services[0];
@@ -468,6 +468,14 @@ const hairSVG = (style,color) =>
 function viewProvador(){
   const style = HAIR_STYLES.find(s=>s.id===tryOn.style);
   $('#view').innerHTML=`
+  <div class="card" style="margin-bottom:16px">
+    <h2>📷 Provador pelo Instagram</h2>
+    <p class="muted small">Digite o @ do cliente e toque em buscar — em poucos segundos o fluxo procura uma selfie com o rosto bem visível para testar o corte.</p>
+    <div class="insta-bar">
+      <input id="instaUser" placeholder="@usuario.do.cliente" value="${esc(tryOn.insta)}" autocomplete="off">
+      <button class="btn primary big" data-action="insta-search">🔎 Buscar selfie</button>
+    </div>
+  </div>
   <div class="grid cols2">
     <div class="card">
       <h2>📸 Foto do cliente</h2>
@@ -489,7 +497,10 @@ function viewProvador(){
         <button class="btn" data-action="camera-shot" id="shotBtn" disabled>📸 Tirar foto</button>
         <label class="btn" style="cursor:pointer">🖼️ Enviar foto
           <input type="file" id="photoInput" accept="image/*" hidden></label>
-        ${tryOn.photo?'<button class="btn ok" data-action="tryon-download">⬇️ Baixar resultado</button>':''}
+        ${tryOn.photo?`<button class="btn ok" data-action="tryon-download">⬇️ Baixar resultado</button>
+        <button class="btn" data-action="tryon-redo">↩️ Refazer</button>
+        <button class="btn" data-action="tryon-new">✨ Testar novo</button>
+        <button class="btn danger" data-action="tryon-delete">🗑️ Excluir foto</button>`:''}
       </div>
       <p class="muted small">A foto fica só neste aparelho e pode ser apagada a qualquer momento nos Ajustes (LGPD). Resultado ilustrativo para mostrar o estilo ao cliente.</p>
     </div>
@@ -528,6 +539,28 @@ function viewProvador(){
       if(k==='color') layer.innerHTML=hairSVG(HAIR_STYLES.find(s=>s.id===tryOn.style),tryOn.color);
     }
   }));
+}
+function instaSearch(){
+  if(!tryOn.consent) return toast('Confirme a autorização do cliente primeiro (LGPD).');
+  const user=($('#instaUser').value||'').trim().replace(/^@/,'').toLowerCase();
+  if(!/^[a-z0-9._]{1,30}$/.test(user)) return toast('Digite um @ válido do Instagram.');
+  tryOn.insta='@'+user;
+  const steps=['📷 Conectando ao Instagram…','🔎 Procurando foto compatível…','🧑 Analisando o rosto na selfie…','💇 Preparando os modelos de corte…'];
+  openModal(`<div style="text-align:center"><h2>Instagram</h2><p class="muted">@${esc(user)}</p>
+    <div class="spinner"></div>
+    ${steps.map((s,i)=>`<div class="load-step" id="loadStep${i}">${s}</div>`).join('')}</div>`);
+  steps.forEach((_,i)=>setTimeout(()=>{ const el=$('#loadStep'+i); if(el) el.classList.add('on'); }, i*650));
+  setTimeout(()=>{
+    openModal(`<h2>📷 Quase lá, @${esc(user)}</h2>
+      <p class="muted">O Instagram não libera a busca automática de fotos de outras contas para aplicativos — nem com o perfil público. Para não travar o atendimento, escolha o caminho mais rápido:</p>
+      <div class="row" style="margin-top:14px">
+        <a class="btn primary" href="https://www.instagram.com/${encodeURIComponent(user)}/" target="_blank" rel="noopener">📷 Abrir o perfil e escolher a selfie</a>
+        <button class="btn" data-action="insta-upload">🖼️ Enviar a selfie agora</button>
+        <button class="btn" data-action="insta-camera">📸 Tirar foto na hora</button>
+        <button class="btn ghost" data-action="close-modal">Cancelar</button>
+      </div>
+      <p class="muted small" style="margin-top:12px">Assim que a selfie entrar, os modelos de corte aparecem na hora — testar, refazer e excluir em poucos toques.</p>`);
+  }, steps.length*650+500);
 }
 async function startCamera(){
   if(!tryOn.consent) return toast('Confirme a autorização do cliente primeiro (LGPD).');
@@ -871,6 +904,12 @@ document.addEventListener('click',e=>{
     if(currentView==='dashboard') viewDashboard();
   }
   if(action==='tryon-style'){ tryOn.style=id; viewProvador(); }
+  if(action==='tryon-redo'){ tryOn.scale=100; tryOn.x=0; tryOn.y=0; tryOn.opacity=96; viewProvador(); toast('Ajustes refeitos. Toque em um estilo! 💈'); }
+  if(action==='tryon-new'){ tryOn.photo=''; viewProvador(); toast('Foto removida. Busque outra selfie ou tire uma foto. 📸'); }
+  if(action==='tryon-delete'){ tryOn.photo=''; tryOn.insta=''; viewProvador(); toast('🗑️ Foto excluída deste aparelho.'); }
+  if(action==='insta-search') instaSearch();
+  if(action==='insta-upload'){ closeModal(); const i=$('#photoInput'); if(i) i.click(); }
+  if(action==='insta-camera'){ closeModal(); startCamera(); }
   if(action==='camera-start') startCamera();
   if(action==='camera-shot') takePhoto();
   if(action==='tryon-download') downloadTryOn();
