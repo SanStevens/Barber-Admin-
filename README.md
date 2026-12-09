@@ -62,6 +62,20 @@ backup com restauração e aviso sonoro do próximo cliente.
 
 <sub>Imagens e demonstrações ilustrativas, com valores de exemplo.</sub>
 
+## 🌟 Destaques
+
+### 📸 Provador de estilos
+
+<img src="docs/assets/feature-provador.svg" alt="Provador de estilos do Barber Admin" width="100%" />
+
+### 📷 Instagram
+
+<img src="docs/assets/feature-instagram.svg" alt="Provador pelo Instagram do Barber Admin" width="100%" />
+
+### 💬 WhatsApp
+
+<img src="docs/assets/feature-whatsapp.svg" alt="Lembretes de WhatsApp do Barber Admin" width="100%" />
+
 ---
 
 ## ▶️ Como rodar
