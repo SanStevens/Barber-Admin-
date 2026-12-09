@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="media-realista/banner-realista.jpg" alt="Barber Admin — gestão de barbearia em poucos toques" width="100%" />
+<img src="docs/assets/banner.svg" alt="Barber Admin — gestão de barbearia em poucos toques" width="100%" />
 
 # Barber Admin
 
@@ -37,24 +37,15 @@ barbearia, com servidor seguro, LGPD e aviso sonoro do próximo cliente.
 
 ### ⚡ 1. Atendimento rápido, agenda e aviso sonoro
 
-<img src="docs/assets/demo-atendimento.svg" alt="Vídeo demonstrativo: atendimento em poucos toques" width="100%" />
+<img src="docs/assets/demo-atendimento.gif" alt="Vídeo demonstrativo: atendimento em poucos toques" width="100%" />
 
-▶️ **[Assistir ao vídeo MP4](videos/01-atendimento-rapido.mp4)**
+### 📸 2. Provador de estilos com foto do cliente
 
-### 📸 2. Provador de estilos com foto do cliente (realista)
-
-[![Provador de estilos realista — clique para assistir ao vídeo](media-realista/provador-antes-depois.jpg)](videos/02b-provador-realista-ia.mp4)
-
-▶️ **[Assistir: provador realista animado](videos/02b-provador-realista-ia.mp4)** ·
-**[Assistir: provador com legendas](videos/02-provador-realista.mp4)**
-
-Mesmo modelo, mesmo rosto — só o cabelo muda: foto do cliente → fade degradê → pompadour.
+<img src="docs/assets/demo-provador.gif" alt="Vídeo demonstrativo: provador de estilos" width="100%" />
 
 ### 🎨 3. Mídia social, WhatsApp e financeiro
 
-<img src="docs/assets/demo-midia.svg" alt="Vídeo demonstrativo: mídia social, WhatsApp e financeiro" width="100%" />
-
-▶️ **[Assistir ao vídeo MP4](videos/03-midia-whatsapp-financeiro.mp4)**
+<img src="docs/assets/demo-midia.gif" alt="Vídeo demonstrativo: mídia social, WhatsApp e financeiro" width="100%" />
 
 ## 🖼️ O painel
 
