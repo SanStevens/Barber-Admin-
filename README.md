@@ -1,16 +1,57 @@
 <div align="center">
 
-<img src="assets/logo.svg" alt="Barber Admin" width="110" />
+<img src="docs/assets/banner.svg" alt="Barber Admin — gestão de barbearia em poucos toques" width="100%" />
 
 # Barber Admin
 
-**Gestão de barbearia em poucos toques — menos digitação, mais corte.**
+**O sistema de gestão feito para a correria da barbearia: menos digitação, mais corte.**
 
-Agenda, atendimento rápido, financeiro, provador de estilos com foto,
-imagens prontas para o Instagram e lembretes de WhatsApp, tudo com a
-identidade visual da sua barbearia.
+Agenda, atendimento rápido em poucos toques, financeiro, provador de estilos
+com foto do cliente, imagens diárias prontas para o Instagram e lembretes de
+WhatsApp — tudo personalizado com a logo e a identidade visual da sua
+barbearia, com servidor seguro, LGPD e aviso sonoro do próximo cliente.
+
+<br />
+
+[![Node](https://img.shields.io/badge/Node-%3E%3D18-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+[![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)](https://web.dev/progressive-web-apps/)
+[![LGPD](https://img.shields.io/badge/LGPD-conforme-1B6AC6?style=for-the-badge)](docs/PRIVACIDADE-LGPD.md)
+[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-green?style=for-the-badge)](LICENSE)
+[![Estrelas](https://img.shields.io/github/stars/SanStevens/Barber-Admin-?style=for-the-badge&color=d4a017)](https://github.com/SanStevens/Barber-Admin-/stargazers)
+
+[Vídeos](#-vídeos-10-segundos-cada) ·
+[Funcionalidades](#-o-que-o-sistema-faz) ·
+[Como rodar](#-como-rodar) ·
+[Segurança](#-segurança) ·
+[LGPD](#-lgpd-e-termos)
+
+**Curtiu a ideia? Deixa uma ⭐ no repositório — ajuda o projeto a crescer!**
 
 </div>
+
+---
+
+
+## 🎬 Vídeos (10 segundos cada)
+
+### ⚡ 1. Atendimento rápido, agenda e aviso sonoro
+
+<img src="docs/assets/demo-atendimento.svg" alt="Vídeo demonstrativo: atendimento em poucos toques" width="100%" />
+
+### 📸 2. Provador de estilos com foto do cliente
+
+<img src="docs/assets/demo-provador.svg" alt="Vídeo demonstrativo: provador de estilos" width="100%" />
+
+### 🎨 3. Mídia social, WhatsApp e financeiro
+
+<img src="docs/assets/demo-midia.svg" alt="Vídeo demonstrativo: mídia social, WhatsApp e financeiro" width="100%" />
+
+## 🖼️ O painel
+
+<img src="docs/assets/dashboard-preview.svg" alt="Pré-visualização do painel do Barber Admin" width="100%" />
+
+<sub>Imagens e demonstrações ilustrativas, com valores de exemplo.</sub>
 
 ---
 
@@ -114,6 +155,7 @@ barber-admin/
 ├── .env.example            # Variáveis de ambiente (segredos fora do código)
 ├── manifest.webmanifest    # Instalação como app (PWA)
 ├── assets/logo.svg         # Logo padrão (substituível nos Ajustes)
+├── docs/assets/            # Banner, painel e vídeos demonstrativos (SVG animado)
 └── docs/
     ├── PRIVACIDADE-LGPD.md
     └── TERMOS-DE-USO.md

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">Barber Admin — gestão de barbearia em poucos toques</title>
+  <desc id="desc">Agenda, atendimento rápido, financeiro, provador de estilos e mídia social para barbearias</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12100c"/><stop offset=".55" stop-color="#1c1913"/><stop offset="1" stop-color="#3a2c08"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f2c94c"/><stop offset="1" stop-color="#d4a017"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#d4a017" stop-opacity=".42"/><stop offset="1" stop-color="#d4a017" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#d4a017" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <circle cx="1060" cy="110" r="330" fill="url(#glow)"/>
+  <circle cx="100" cy="600" r="250" fill="url(#glow)" opacity=".5"/>
+
+  <!-- barber pole -->
+  <g transform="translate(92 84)">
+    <rect x="18" y="6" width="40" height="64" rx="20" fill="#f5efe4"/>
+    <path d="M18 22 58 38v12L18 34Z" fill="#c0392b"/>
+    <path d="M18 46 58 62v8H18Z" fill="#2456a6"/>
+    <rect x="12" y="0" width="52" height="10" rx="5" fill="url(#accent)"/>
+    <rect x="12" y="66" width="52" height="10" rx="5" fill="url(#accent)"/>
+  </g>
+  <text x="190" y="122" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="900" letter-spacing="3" fill="#f5efe4">BARBER <tspan fill="#f2c94c">ADMIN</tspan></text>
+  <text x="190" y="152" font-family="Inter, Arial, sans-serif" font-size="15" letter-spacing="4" fill="#b8ab90">GESTÃO DE BARBEARIA</text>
+
+  <text x="92" y="268" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="900" letter-spacing="-1" fill="#f5efe4">Menos digitação.</text>
+  <text x="92" y="340" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="900" letter-spacing="-1" fill="url(#accent)">Mais corte.</text>
+  <text x="94" y="394" font-family="Inter, Arial, sans-serif" font-size="24" fill="#e8dfc9">Agenda, caixa, financeiro, provador de estilos e posts</text>
+  <text x="94" y="428" font-family="Inter, Arial, sans-serif" font-size="24" fill="#e8dfc9">prontos — tudo em poucos toques, na correria da barbearia.</text>
+
+  <g font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#f5efe4">
+    <rect x="92" y="474" width="170" height="42" rx="21" fill="#3a2c08" fill-opacity=".65" stroke="#d4a017" stroke-opacity=".65"/><text x="116" y="501">Atendimento ⚡</text>
+    <rect x="276" y="474" width="118" height="42" rx="21" fill="#3a2c08" fill-opacity=".65" stroke="#d4a017" stroke-opacity=".65"/><text x="306" y="501">Agenda</text>
+    <rect x="408" y="474" width="140" height="42" rx="21" fill="#3a2c08" fill-opacity=".65" stroke="#d4a017" stroke-opacity=".65"/><text x="434" y="501">Financeiro</text>
+    <rect x="562" y="474" width="128" height="42" rx="21" fill="#3a2c08" fill-opacity=".65" stroke="#d4a017" stroke-opacity=".65"/><text x="590" y="501">Provador</text>
+    <rect x="704" y="474" width="128" height="42" rx="21" fill="url(#accent)"/><text x="730" y="501" fill="#1a1405">Mídia Social</text>
+  </g>
+
+  <!-- phone mock -->
+  <g transform="translate(930 118) rotate(4)">
+    <rect width="248" height="470" rx="38" fill="#0c0a07" stroke="#57492a" stroke-width="2"/>
+    <rect x="14" y="14" width="220" height="442" rx="28" fill="#1c1913"/>
+    <rect x="92" y="24" width="64" height="7" rx="3.5" fill="#38301f"/>
+    <text x="34" y="72" font-family="Inter, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#f2c94c" font-weight="800">PAINEL</text>
+    <text x="34" y="102" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="900" fill="#f5efe4">Bom dia, barbeiro</text>
+    <rect x="34" y="126" width="180" height="86" rx="18" fill="url(#accent)"/>
+    <text x="52" y="156" font-family="Inter, Arial, sans-serif" font-size="13" fill="#5a4708">Caixa de hoje</text>
+    <text x="52" y="194" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="900" fill="#1a1405">R$ 640</text>
+    <g font-family="Inter, Arial, sans-serif">
+      <rect x="34" y="232" width="84" height="72" rx="16" fill="#242017"/>
+      <text x="48" y="260" font-size="12" fill="#b8ab90">Agendados</text>
+      <text x="48" y="290" font-size="26" font-weight="800" fill="#f5efe4">9</text>
+      <rect x="130" y="232" width="84" height="72" rx="16" fill="#242017"/>
+      <text x="144" y="260" font-size="12" fill="#b8ab90">Próximo</text>
+      <text x="144" y="290" font-size="22" font-weight="800" fill="#f2c94c">14:30</text>
+      <rect x="34" y="324" width="180" height="58" rx="16" fill="#242017"/>
+      <text x="52" y="348" font-size="14" font-weight="700" fill="#f5efe4">⚡ Corte + Barba</text>
+      <text x="52" y="368" font-size="12" fill="#b8ab90">1 toque e lança no caixa</text>
+    </g>
+    <rect x="34" y="406" width="180" height="34" rx="17" fill="#0c0a07"/>
+    <g fill="#6b5d3f"><circle cx="62" cy="423" r="5"/><circle cx="104" cy="423" r="5"/><circle cx="146" cy="423" r="5"/><circle cx="188" cy="423" r="5"/></g>
+    <circle cx="62" cy="423" r="5" fill="#f2c94c"/>
+  </g>
+</svg>
