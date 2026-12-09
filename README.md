@@ -74,7 +74,7 @@ No celular, abra o endereço no navegador e use **“Adicionar à tela inicial�
 para usar como aplicativo (PWA).
 
 > Os dados ficam salvos no navegador do aparelho (`localStorage`).
-> Faça backup em **Ajustes → Exportar dados (JSON)**.
+> Faça backup em **Ajustes → Fazer backup (JSON)** e recupere em **Ajustes → Restaurar backup**, escolhendo o arquivo baixado.
 
 ---
 
@@ -138,7 +138,7 @@ encadeados por hash.
 - Documentos completos em [`docs/PRIVACIDADE-LGPD.md`](docs/PRIVACIDADE-LGPD.md)
   e [`docs/TERMOS-DE-USO.md`](docs/TERMOS-DE-USO.md)
 - Foto só com autorização; mensagem de retorno só para quem consentiu
-- Exportar e apagar todos os dados em **Ajustes**
+- Fazer backup, restaurar backup e apagar todos os dados em **Ajustes**
 
 > Estes textos são um ponto de partida e não substituem assessoria jurídica.
 

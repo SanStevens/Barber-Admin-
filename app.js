@@ -718,7 +718,9 @@ function viewConfig(){
           <button class="btn" data-action="mfa-setup">🔑 Ativar MFA (2 fatores)</button>
           <button class="btn" data-action="audit-log">🧾 Logs de auditoria</button>
           <button class="btn" data-action="logout">🚪 Sair</button>
-          <button class="btn" data-action="export-data">⬇️ Exportar dados (JSON)</button>
+          <button class="btn" data-action="export-data">⬇️ Fazer backup (JSON)</button>
+          <label class="btn" for="backupInput" style="cursor:pointer">⬆️ Restaurar backup</label>
+          <input id="backupInput" type="file" accept="application/json,.json" hidden>
           <button class="btn danger" data-action="wipe-data">🗑️ Apagar todos os dados</button>
         </div>
         <form id="privacyForm" class="form-grid" style="margin-top:14px">
@@ -753,6 +755,30 @@ function viewConfig(){
     serviceById(i.dataset.servicePrice).price=Number(i.value)||0; save(); toast('Preço atualizado.'); }));
   $$('[data-service-min]').forEach(i=>i.addEventListener('change',()=>{
     serviceById(i.dataset.serviceMin).minutes=Number(i.value)||30; save(); toast('Duração atualizada.'); }));
+  $('#backupInput').addEventListener('change',e=>{
+    const file=e.target.files[0]; e.target.value='';
+    if(!file) return;
+    const reader=new FileReader();
+    reader.onload=()=>{
+      let data;
+      try{ data=JSON.parse(reader.result); }
+      catch{ toast('❌ Arquivo de backup inválido (não é um JSON válido).'); return; }
+      const ok = data && typeof data==='object'
+        && data.settings && typeof data.settings==='object'
+        && Array.isArray(data.services) && Array.isArray(data.clients)
+        && Array.isArray(data.appointments) && Array.isArray(data.transactions);
+      if(!ok){ toast('❌ Esse arquivo não é um backup do Barber Admin.'); return; }
+      const resumo=`${data.clients.length} cliente(s), ${data.appointments.length} agendamento(s) e ${data.transactions.length} lançamento(s)`;
+      if(!confirm(`Restaurar este backup (${resumo})?\n\nEle SUBSTITUI todos os dados atuais deste aparelho.`)) return;
+      const base=seedState();
+      state={...base, ...data,
+        settings:{...base.settings, ...data.settings},
+        durations:Array.isArray(data.durations)?data.durations:[]};
+      save(); applyIdentity(); go('dashboard');
+      toast(`✅ Backup restaurado: ${resumo}.`);
+    };
+    reader.readAsText(file);
+  });
 }
 
 /* ---------- LGPD ---------- */
@@ -914,7 +940,8 @@ document.addEventListener('click',e=>{
   if(action==='export-data'){
     const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'});
     const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
-    a.download='barber-admin-dados.json'; a.click(); URL.revokeObjectURL(a.href);
+    a.download=`barber-admin-backup-${todayISO()}.json`; a.click(); URL.revokeObjectURL(a.href);
+    toast('⬇️ Backup baixado. Guarde o arquivo em local seguro.');
   }
   if(action==='wipe-data'){
     if(confirm('Apagar TODOS os dados do Barber Admin neste aparelho? Essa ação não tem volta.')){
